@@ -1,0 +1,19 @@
+Fever,Cough,Headache,Vomiting,Fatigue,BodyPain,SoreThroat,RunnyNose,Nausea,Diarrhea,Disease
+1,1,1,0,1,1,1,1,0,0,Common Cold
+1,1,1,0,1,1,1,0,0,0,Flu
+1,1,1,0,1,1,0,0,0,0,COVID-19
+1,0,1,1,1,1,0,0,1,0,Malaria
+1,0,1,1,1,1,0,0,1,1,Typhoid
+1,0,1,1,1,1,0,0,0,0,Dengue
+0,0,1,1,0,0,0,0,1,1,Food Poisoning
+0,0,1,0,0,0,0,0,0,0,Migraine
+1,1,1,0,1,1,1,0,0,0,Pneumonia
+1,1,0,0,1,1,1,1,0,0,Common Cold
+1,1,0,0,1,1,1,0,0,0,Flu
+1,1,1,0,1,1,0,1,0,0,COVID-19
+1,0,0,1,1,1,0,0,1,0,Malaria
+1,0,1,1,1,0,0,0,1,1,Typhoid
+1,0,1,0,1,1,0,0,0,0,Dengue
+0,0,1,1,0,0,0,0,1,1,Food Poisoning
+0,0,1,0,0,0,0,0,0,0,Migraine
+1,1,1,0,1,1,1,0,0,0,Pneumonia

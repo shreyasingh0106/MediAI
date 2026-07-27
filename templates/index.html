@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+
+{% block title %}
+Home | MediAI
+{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="container">
+
+        <h1>
+            AI Powered Healthcare Recommendation System
+        </h1>
+
+        <p>
+            Predict diseases.
+            <br>
+            Recommend medicines.
+            <br>
+            Personalize healthcare using Artificial Intelligence.
+        </p>
+
+        <a href="/signup" class="btn btn-lg btn-primary mt-3">
+            Get Started
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="{{ url_for('static', filename='images/doctor.svg') }}">
+
+    </div>
+
+</section>
+
+<section class="features py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2>
+                Why Choose MediAI?
+            </h2>
+
+            <p class="text-muted">
+
+                Intelligent healthcare powered by Artificial Intelligence.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <h4>
+                        Disease Prediction
+                    </h4>
+
+                    <p>
+
+                        Predict diseases using Machine Learning.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <h4>
+                        Medicine Recommendation
+                    </h4>
+
+                    <p>
+
+                        AI recommends medicines according to patient profile.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="feature-card">
+
+                    <h4>
+                        Personalized Healthcare
+                    </h4>
+
+                    <p>
+
+                        Smart recommendations based on health history.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

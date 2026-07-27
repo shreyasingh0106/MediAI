@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+
+{% block title %}
+Disease Prediction | MediAI
+{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="card shadow-lg p-4">
+
+        <h2 class="text-center mb-4">
+            🩺 AI Disease Prediction
+        </h2>
+
+        <form method="POST">
+
+            <div class="row">
+
+                <div class="col-md-4 mb-3">
+                    <input type="checkbox" name="fever" value="1">
+                    Fever
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <input type="checkbox" name="cough" value="1">
+                    Cough
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <input type="checkbox" name="headache" value="1">
+                    Headache
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <input type="checkbox" name="vomiting" value="1">
+                    Vomiting
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <input type="checkbox" name="fatigue" value="1">
+                    Fatigue
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <input type="checkbox" name="bodypain" value="1">
+                    Body Pain
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <input type="checkbox" name="sorethroat" value="1">
+                    Sore Throat
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <input type="checkbox" name="runnynose" value="1">
+                    Runny Nose
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <input type="checkbox" name="nausea" value="1">
+                    Nausea
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <input type="checkbox" name="diarrhea" value="1">
+                    Diarrhea
+                </div>
+
+            </div>
+
+            <button class="btn btn-primary w-100 mt-3">
+                Predict Disease
+            </button>
+
+        </form>
+
+       {% if prediction %}
+
+<div class="card mt-4 shadow">
+
+    <div class="card-header bg-success text-white">
+        <h3>🩺 AI Prediction Result</h3>
+    </div>
+
+    <div class="card-body">
+
+        <h2 class="text-success">
+            {{ prediction }}
+        </h2>
+
+        <hr>
+
+        <h4>📖 Description</h4>
+        <p>{{ disease_info.description }}</p>
+
+        <h4 class="text-primary">💊 Suggested Medicine</h4>
+        <p>{{ disease_info.medicine }}</p>
+
+        <h4 class="text-success">🥗 Recommended Diet</h4>
+        <p>{{ disease_info.diet }}</p>
+
+        <h4 class="text-warning">🩺 Health Advice</h4>
+        <p>{{ disease_info.advice }}</p>
+
+        <div class="alert alert-warning mt-4">
+            <strong>⚠ Disclaimer:</strong><br>
+            These suggestions are for educational purposes only.
+            Always consult a qualified healthcare provider before taking any medication.
+        </div>
+
+    </div>
+
+</div>
+
+{% endif %}
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,222 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+
+min-height:100vh;
+
+color:white;
+
+}
+
+.navbar{
+
+padding:20px;
+
+background:rgba(255,255,255,0.05);
+
+backdrop-filter:blur(10px);
+
+}
+
+.hero{
+
+height:90vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:60px;
+
+font-weight:700;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+margin-top:20px;
+
+margin-bottom:20px;
+
+color:#d9d9d9;
+
+}
+/* ===========================
+   Features Section
+=========================== */
+
+.features{
+    background:#f8fbff;
+    padding:100px 0;
+}
+
+.features h2{
+    font-size:42px;
+    font-weight:700;
+    color:#0d1b2a;
+}
+
+.feature-card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    transition:0.3s;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    height:100%;
+    color:#222;
+}
+
+.feature-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.feature-card i{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.feature-card h4,
+.feature-card h5{
+    color:#0d1b2a;
+    font-weight:700;
+    margin-top:15px;
+    margin-bottom:10px;
+}
+
+.feature-card p{
+    color:#6c757d;
+    margin-bottom:20px;
+}
+
+.feature-card .btn{
+    border-radius:10px;
+    padding:10px 25px;
+}
+/* ======================
+   Authentication Pages
+====================== */
+
+.auth-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.auth-card{
+    width:420px;
+    background:white;
+    color:#222;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,.2);
+}
+
+.auth-card h2{
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.auth-card p{
+    color:#777;
+}
+
+.auth-card label{
+    margin-bottom:8px;
+    font-weight:500;
+}
+
+.auth-card .form-control{
+    height:50px;
+    border-radius:10px;
+}
+
+.auth-card button{
+    height:50px;
+    border-radius:10px;
+    font-size:18px;
+}
+/* ===========================
+   Signup Page
+=========================== */
+
+.signup-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.signup-card{
+
+    width:450px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+
+}
+
+.signup-card h2{
+    text-align:center;
+    margin-bottom:10px;
+    font-weight:700;
+}
+
+.signup-card p{
+    text-align:center;
+    color:#d8d8d8;
+    margin-bottom:30px;
+}
+
+.signup-card .form-control{
+
+    height:55px;
+
+    border-radius:12px;
+
+    border:none;
+
+}
+
+.signup-card .btn{
+
+    height:55px;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.signup-card a{
+    text-decoration:none;
+}

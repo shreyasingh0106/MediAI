@@ -1,0 +1,184 @@
+{% extends "base.html" %}
+
+{% block title %}
+Dashboard | MediAI
+{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h2 class="fw-bold text-white">
+            Welcome, {{ fullname }} 👋
+        </h2>
+
+        <p class="text-light">
+            Manage your health with AI-powered tools.
+        </p>
+        <a href="/download_report" class="btn btn-success mt-3">
+    <i class="bi bi-download"></i>
+    Download Health Report
+</a>
+
+    </div>
+
+    <!-- Quick Actions -->
+
+    <div class="row g-4">
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="feature-card">
+
+                <i class="bi bi-person-vcard-fill text-primary"></i>
+
+                <h5>Patient Profile</h5>
+
+                <p>
+                    View and update your personal health profile.
+                </p>
+
+                <a href="/profile" class="btn btn-primary">
+                    Open
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="feature-card">
+
+                <i class="bi bi-heart-pulse-fill text-danger"></i>
+
+                <h5>Disease Prediction</h5>
+
+<p>
+    Predict diseases using AI based on symptoms.
+</p>
+
+<a href="/predict" class="btn btn-primary">
+    Open
+</a>
+            </div>
+
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="feature-card">
+
+                <i class="bi bi-capsule-pill text-success"></i>
+
+                <h5>Medicine Recommendation</h5>
+
+                <p>
+                    Get medicine suggestions after prediction.
+                </p>
+
+                <a href="#" class="btn btn-primary">
+                    Coming Soon
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+
+            <div class="feature-card">
+
+    <i class="bi bi-clock-history text-warning"></i>
+
+    <h5>Prediction History</h5>
+
+    <p>
+        View all previous disease predictions.
+    </p>
+
+    <a href="/history" class="btn btn-primary">
+        Open
+    </a>
+
+</div>
+
+        </div>
+
+    </div>
+
+    <!-- Health Summary -->
+
+    <div class="mt-5">
+
+        <h3 class="text-white mb-4">
+            Health Summary
+        </h3>
+
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="feature-card">
+
+                    <i class="bi bi-heart-fill text-danger"></i>
+
+                    <h5>Heart Rate</h5>
+
+                    <h3>{{ profile["heart_rate"] if profile else "--" }} BPM</h3>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="feature-card">
+
+                    <i class="bi bi-activity text-primary"></i>
+
+                    <h5>Blood Pressure</h5>
+
+                    <h3>{{ profile["blood_pressure"] if profile else "--" }}</h3>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="feature-card">
+
+                    <i class="bi bi-speedometer2 text-success"></i>
+
+                    <h5>BMI</h5>
+
+                    <h3>{{ profile["bmi"] if profile else "--" }}</h3>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="feature-card">
+
+                    <i class="bi bi-droplet-fill text-info"></i>
+
+                    <h5>Sugar Level</h5>
+
+                    <h3>{{ profile["sugar_level"] if profile else "--" }} mg/dL</h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
