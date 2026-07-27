@@ -566,8 +566,8 @@ def download_report():
     return send_file(pdf_file, as_attachment=True)
 
 
+# Create database tables when the app starts
+create_tables()
+
 if __name__ == "__main__":
-
-    create_tables()
-
     app.run(debug=True)
